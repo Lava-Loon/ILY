@@ -121,3 +121,57 @@ h1 {
         opacity: 0;
     }
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+        height: auto;
+        min-height: 500px;
+        padding: 20px;
+        display: flex;
+        flex-direction: row;
+        /* Allow side-by-side */
+        flex-wrap: wrap;
+        /* Wrap content */
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        /* Center vertically in the form */
+    }
+
+    h1 {
+        position: static;
+        font-size: 30px;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 60px;
+        height: auto;
+        width: 100%;
+        /* Force H1 to take full line */
+    }
+
+    .btn {
+        position: static;
+        display: flex;
+        justify-content: center;
+        width: auto;
+        /* Allow it to shrink to button size */
+        margin: 10px;
+    }
+
+    .btn button,
+    .no {
+        width: 120px;
+        height: 60px;
+        font-size: 1.1rem;
+    }
+
+    .no {
+        /* Ensure it starts in a predictable place if not moved yet */
+        position: static;
+        margin: 10px;
+        margin-top: 10px;
+        /* Override previous margin */
+    }
+}
